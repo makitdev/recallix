@@ -1,0 +1,24 @@
+# Port scanning notes
+**Bold**, *italic*, ==highlight==, #cybersecurity and a [[Nmap]] link.
+
+> [!tip] Only scan systems you are allowed to test.
+
+```bash
+nmap -sV 127.0.0.1
+```
+
+## Image
+![Obsidian logo](https://obsidian.md/images/obsidian-logo-gradient.svg)
+
+## HTML
+:::html
+<div style="padding:12px;border:2px solid orange;border-radius:8px">
+
+  <h3>HTML card</h3>
+  <p>This is rendered, not shown as code.</p>
+</div>
+:::
+
+## Checklist
+- [x] Create the .sri format
+- [ ] Add more block types

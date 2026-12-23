@@ -1,0 +1,2 @@
+.sri-editor { width: 100%; height: 100%; resize: none; font-family: var(--font-monospace); }
+.sri-preview { max-width: var(--file-line-width); margin: 0 auto; }

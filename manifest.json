@@ -1,0 +1,9 @@
+{
+  "id": "recallix",
+  "name": "Recallix",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "View .sri files and mirror them into Markdown notes automatically.",
+  "author": "Sriram",
+  "isDesktopOnly": false
+}
